@@ -26,7 +26,7 @@ export default function Home() {
           {site.availability}
         </p>
         <h1 className="font-jakarta text-h3 font-bold">
-          {home.headline.lead} <span className="text-accent">{home.headline.accent}</span>
+          {home.headline}
         </h1>
         {/* The "Recent work" proof line is removed (Lumbini, 2026-10-28). */}
         <p className="font-dm text-body-m text-body">{home.intro}</p>

@@ -1,12 +1,10 @@
 // Home copy, verbatim from Figma Prototype frame 103:2944.
 
 export const home = {
-  headline: {
-    lead: "How do people find their way through complex software?",
-    accent: "I design the structure.",
-  },
+  // Verbatim from Figma 103:2957, double space included (Lumbini, 2026-12-30).
+  headline: "Hi! I’m Lumbini, a Product Designer  who ships products which reduces complexity.",
   intro:
-    "My background is in history and archival research. I bring the same habit to design: find the pattern, then make the structure easy to see.",
+    "My background in history and archival research, helped me first understand the problem, then make the structure easy to see.",
   proofLabel: "Recent work",
   proof:
     "An AI voice-recall feature, an enterprise venue tool, an intranet, a booking flow for older adults, and Bloom and Heal, an academic project.",
